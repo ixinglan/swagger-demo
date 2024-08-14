@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: api-test
+  # 解决springboot 2.6以上与 swagger 3.0.0 升级后不生效问题
+  mvc:
+    pathmatch:
+      matching-strategy: ant-path-matcher
+
+server:
+  port: 8080
